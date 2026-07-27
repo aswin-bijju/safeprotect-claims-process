@@ -1,0 +1,11 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.tmp
+.~lock.*#
+~$*
+
+# Power BI cache
+*.pbix.tmp
+
+# keep everything else — this is a portfolio repo
